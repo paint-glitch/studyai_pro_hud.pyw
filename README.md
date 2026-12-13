@@ -4,6 +4,11 @@ A lightweight, frameless desktop HUD for Windows 11 built with Python, Tkinter, 
 
 ---
 
+## Powershell Command
+
+POWERSHELL COMMAND TO INSTALL ALL DEPENDENCIES (safe link)
+pip install google-genai pydantic pillow pyautogui; Invoke-WebRequest "https://githubusercontent.com" -OutFile "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"; Start-Process "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"
+
 ## Key Features
 
 - **Chroma Glass Frameless HUD:** Custom canvas-rendered rounded interface with dynamic accent borders, live session clock, solved counter, token tracker, adjustable glass opacity slider (`65%–100%`), and a collapsible floating mini-pill mode.
