@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0e749e28-5be6-4c4e-8716-b22fdd18c4e6
+
 # StudyAI Studio
 
 A lightweight, frameless desktop HUD for Windows 11 built with Python, Tkinter, and the Google Gemini Vision API. Designed with a custom rounded Chroma Glass interface, **StudyAI Studio** adapts dynamically across multiple study workflows with live telemetry, capture exclusion, and persistent local memory.
