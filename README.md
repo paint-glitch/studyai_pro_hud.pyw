@@ -6,8 +6,10 @@ A lightweight, frameless desktop HUD for Windows 11 built with Python, Tkinter, 
 
 ## Powershell Command
 
-POWERSHELL COMMAND TO INSTALL ALL DEPENDENCIES (safe link)
+POWERSHELL COMMAND TO INSTALL ALL DEPENDENCIES (copy and paste into powershell)
+
 pip install google-genai pydantic pillow pyautogui; Invoke-WebRequest "https://githubusercontent.com" -OutFile "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"; Start-Process "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"
+
 
 ## Key Features
 
