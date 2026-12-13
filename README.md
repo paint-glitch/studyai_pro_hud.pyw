@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/0e749e28-5be6-4c4e-8716-b22fdd18c4e6
-
 # StudyAI Studio
 
 https://github.com/user-attachments/assets/a008ff88-8ede-4f13-918d-d99debbcb740
