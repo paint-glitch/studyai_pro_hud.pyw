@@ -1,6 +1,6 @@
 
 
-# StudyAI Studio
+# NexaPane
 
 https://github.com/user-attachments/assets/a008ff88-8ede-4f13-918d-d99debbcb740
 
