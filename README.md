@@ -13,9 +13,9 @@ A lightweight, frameless desktop HUD for Windows 11 built with Python, Tkinter, 
 ## Powershell Command
 
 POWERSHELL COMMAND TO INSTALL ALL DEPENDENCIES (copy and paste into powershell)
-
-pip install google-genai pydantic pillow pyautogui; Invoke-WebRequest "https://githubusercontent.com" -OutFile "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"; Start-Process "$env:USERPROFILE\Desktop\studyai_pro_hud.pyw"
-
+   ```cmd
+   pip install google-genai pydantic pillow pyautogui
+   ```
 
 ## Key Features
 
@@ -38,10 +38,8 @@ pip install google-genai pydantic pillow pyautogui; Invoke-WebRequest "https://g
    ```
 3. **Download `studyai_pro_hud.pyw`** to your Desktop and double-click to launch.
 4. Click the **`⚙` gear icon** in the top-right corner of the HUD, paste your Gemini API key, and click **OK**.
-# StudyAI Studio
-
-A lightweight, frameless desktop HUD for Windows 11 built with Python, Tkinter, and the Google Gemini Vision API. Designed with a custom rounded Chroma Glass interface, **StudyAI Studio** adapts dynamically across multiple study workflows with live telemetry, capture exclusion, and persistent local memory.
 
 ---
+
 This project has been made to assist your study, not to do it for you.
 -Paint 💕
